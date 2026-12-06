@@ -1,8 +1,6 @@
 {
     "name": "misaf/vendra-newsletter-api",
     "description": "API Platform services for the Vendra Newsletter module",
-    "license": "MIT",
-    "type": "vendra-module",
     "keywords": [
         "laravel",
         "filamentphp",
@@ -10,6 +8,8 @@
         "vendra",
         "newsletter-api"
     ],
+    "homepage": "https://github.com/misaf/vendra-newsletter-api",
+    "license": "MIT",
     "authors": [
         {
             "name": "Ehsan Mahmoodi",
@@ -17,11 +17,7 @@
             "role": "Developer"
         }
     ],
-    "homepage": "https://github.com/misaf/vendra-newsletter-api",
-    "support": {
-        "issues": "https://github.com/misaf/vendra-newsletter-api/issues",
-        "source": "https://github.com/misaf/vendra-newsletter-api"
-    },
+    "type": "vendra-module",
     "require": {
         "php": "^8.4",
         "illuminate/support": "^13.0",
@@ -30,11 +26,16 @@
         "misaf/vendra-support": "self.version",
         "spatie/laravel-package-tools": "^1.93.1"
     },
-    "minimum-stability": "stable",
-    "prefer-stable": true,
     "autoload": {
         "psr-4": {
             "Misaf\\VendraNewsletterApi\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Misaf\\VendraNewsletterApi\\Providers\\NewsletterApiServiceProvider"
+            ]
         }
     },
     "config": {
@@ -47,12 +48,11 @@
         "preferred-install": "dist",
         "sort-packages": true
     },
-    "extra": {
-        "laravel": {
-            "providers": [
-                "Misaf\\VendraNewsletterApi\\Providers\\NewsletterApiServiceProvider"
-            ]
-        }
+    "support": {
+        "issues": "https://github.com/misaf/vendra-newsletter-api/issues",
+        "source": "https://github.com/misaf/vendra-newsletter-api"
     },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
     "$schema": "https://getcomposer.org/schema.json"
 }
